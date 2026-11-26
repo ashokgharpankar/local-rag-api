@@ -39,7 +39,7 @@ ollama pull nomic-embed-text
 2. Clone the Repository & Set Up with uv
 Clone the repository and initialize the project environment using uv:
 ```bash
-git clone [https://github.com/ashokgharpankar/local-rag-api.git](https://github.com/ashokgharpankar/local-rag-api.git)
+git clone https://github.com/ashokgharpankar/local-rag-api.git
 cd local-rag-api
 
 # Pin python version and sync dependencies
@@ -90,19 +90,5 @@ Embeds the user query, performs semantic similarity search against ChromaDB, ext
 ---
 
 ## 💡 Enterprise Use Cases
-- Air-Gapped & Compliance-First AI: Runs 100% locally with zero data sent to external cloud APIs, satisfying strict GDPR, HIPAA, and financial security requirements.
+- Air-Gapped & Compliance-First AI: Runs 100% locally with zero data sent to external cloud APIs, a fit for teams with strict data-residency or compliance constraints.
 - Vendor-Agnostic Gateway: Uses an OpenAI-compatible client interface, allowing seamless switching between local weights and cloud providers (like GPT-4o) with zero application logic changes.
-
-
----
-
-
-### How to Save & Push the Updated README to GitHub
-
-Once you've updated the `README.md` file in your editor, run these quick Git commands in your terminal to push the changes:
-
-```bash
-git add README.md
-git commit -m "Docs: Update comprehensive README with installation and API usage"
-git push origin main
-```
